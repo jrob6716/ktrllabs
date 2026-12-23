@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 48">
+  <title>KTRLLABS</title>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#18271e" stroke="#37483a"/>
+  <g transform="rotate(31 24 24)">
+    <path d="M16 7v26a8 8 0 0 0 16 0V7" fill="#1c3828" stroke="#c9efae" stroke-width="3.2"/>
+    <path d="M17 27h3l2.4-5.2 3.1 7.3 2.1-4.1H31v8a7 7 0 0 1-14 0Z" fill="#a6e89a"/>
+    <path d="M14.2 6.7h19.6" fill="none" stroke="#d8f7c4" stroke-width="4.3" stroke-linecap="round"/>
+  </g>
+  <g fill="#f0f3ed" transform="translate(63 13)">
+    <path d="M0 0h5v9l11-9h8L11 11l14 11h-9L5 13v9H0z"/>
+    <path d="M26 0h24v4.5h-9.5V22h-5V4.5H26z"/>
+    <path fill-rule="evenodd" d="M54 0h17c4.5 0 7 2.7 7 7.2 0 3.7-1.7 6.1-5 6.9L80 22h-7l-6.3-7.5H59V22h-5zm5 4.5v5.6h11c2 0 3-.9 3-2.9 0-1.8-1-2.7-3-2.7z"/>
+    <path d="M83 0h5v17.5h15V22H83z"/>
+  </g>
+  <g fill="#cbdac8" transform="translate(170 13)">
+    <path d="M0 0h5v17.5h15V22H0z"/>
+    <path fill-rule="evenodd" d="m22 22 11-22h6l11 22h-5.7l-2.2-4.6H29.9L27.7 22zm10-9h8L36 4.7z"/>
+    <path fill-rule="evenodd" d="M53 0h16c4.6 0 7.2 2.1 7.2 5.8 0 2.2-1.2 3.9-3.1 4.8 2.5.6 4.1 2.6 4.1 5.3 0 4-2.7 6.1-7.6 6.1H53zm5 4.2v4.7h10.4c1.8 0 2.8-.8 2.8-2.4s-1-2.3-2.8-2.3zm0 8.8v4.8h11.3c1.9 0 2.9-.8 2.9-2.4s-1-2.4-2.9-2.4z"/>
+    <path d="M106 0v4.4H89c-1.7 0-2.7.8-2.7 2.2 0 1.5.8 2.1 2.7 2.2l10.6.5c4.8.3 7.4 2.4 7.4 6.3 0 4.3-3 6.4-8.3 6.4H81v-4.4h17.8c2.1 0 3.1-.7 3.1-2.1s-.9-2.1-2.8-2.2l-10.7-.5C83.6 12.5 81 10.4 81 6.5 81 2.3 84.1 0 89.1 0z"/>
+  </g>
+</svg>
