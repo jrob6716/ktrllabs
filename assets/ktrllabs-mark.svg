@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
   <title>KTRLLABS</title>
   <rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#18271e" stroke="#37483a"/>
-  <g transform="rotate(31 24 24)">
-    <path d="M16 7v26a8 8 0 0 0 16 0V7" fill="#1c3828" stroke="#c9efae" stroke-width="3.2"/>
-    <path d="M17 27h3l2.4-5.2 3.1 7.3 2.1-4.1H31v8a7 7 0 0 1-14 0Z" fill="#a6e89a"/>
-    <path d="M14.2 6.7h19.6" fill="none" stroke="#d8f7c4" stroke-width="4.3" stroke-linecap="round"/>
+  <g stroke-linejoin="round">
+    <path d="M19 7v11L8.7 35.5A3 3 0 0 0 11.3 40h25.4a3 3 0 0 0 2.6-4.5L29 18V7Z" fill="#1c3828" stroke="#c9efae" stroke-width="3"/>
+    <path d="M16.1 26h3.8l2.6-4.2 3.4 8 2.6-4h3.2l6.2 10.5q1 2.2-1.4 2.2h-25q-2.2 0-1.2-2Z" fill="#a6e89a"/>
+    <path d="M17 7h14" stroke="#d8f7c4" stroke-width="4" stroke-linecap="round"/>
   </g>
 </svg>
