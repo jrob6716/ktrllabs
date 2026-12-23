@@ -23,6 +23,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #b7e79f; outline-off
 .identity { flex-shrink: 0; padding-block: 6px; }
 .identity img, .footer-brand img { display: block; height: auto; }
 .identity img { width: clamp(160px, 15vw, 216px); }
+.footer-brand { display: inline-block; }
 .footer-brand img { width: 125px; }
 nav { gap: clamp(18px, 3vw, 44px); font-size: 14px; font-weight: 550; }
 nav a, footer a, .back { padding-block: 10px; }
