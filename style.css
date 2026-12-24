@@ -126,10 +126,9 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 }
 
 .support-note { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 32px; margin-top: 18px; padding: 22px clamp(20px, 3vw, 44px); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.support-note .support { margin-top: 0; }
 .support-note h2 { font-size: 23px; }
 .support-note p { max-width: 68ch; margin-top: 6px; color: var(--muted); line-height: 1.5; }
-.support-button { display: inline-flex; align-items: center; gap: 14px; padding: 12px 18px; background: #b7d5ff; color: #152335; border-radius: 7px; font-size: 14px; font-weight: 650; }
-.support-button:hover { background: #d7e8ff; }
 .support-nav { color: #b7d5ff; }
 @media (max-width: 600px) {
   .mast:has(.support-nav) { flex-wrap: wrap; padding-block: 10px; }
