@@ -117,3 +117,10 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
   .studio-intro { align-items: flex-start; }
   .studio-intro > img { width: 44px; height: 44px; }
 }
+
+.support { margin-top: 12px; }
+.support-link { display: inline-block; color: #a8c9ff; }
+.support:has(.kofi-button) .support-link { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .support .kofitext img.kofiimg { animation: none; }
+}
